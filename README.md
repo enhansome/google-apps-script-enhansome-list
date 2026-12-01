@@ -91,8 +91,8 @@ A curated list of Google Apps Script resources. Want to add or fix something? Re
 ## Development
 
 * [gdrive](https://github.com/prasmussen/gdrive) ⚠️ Archived Google Drive CLI Client
-* [google/clasp](https://github.com/google/clasp) ⭐ 5,925 | 🐛 61 | 🌐 TypeScript | 📅 2026-11-18 Develop Apps Script projects locally using clasp (Command Line Apps Script Projects) CLI
-* [gas-github](https://github.com/leonhartX/gas-github) ⭐ 4,682 | 🐛 51 | 🌐 JavaScript | 📅 2025-03-12 Chrome-extension to manage Google Apps Script(GAS) code with github/github enterprise
+* [google/clasp](https://github.com/google/clasp) ⭐ 5,931 | 🐛 62 | 🌐 TypeScript | 📅 2026-11-18 Develop Apps Script projects locally using clasp (Command Line Apps Script Projects) CLI
+* [gas-github](https://github.com/leonhartX/gas-github) ⭐ 4,691 | 🐛 51 | 🌐 JavaScript | 📅 2025-03-12 Chrome-extension to manage Google Apps Script(GAS) code with github/github enterprise
 * [fossamagna/gas-webpack-plugin](https://github.com/fossamagna/gas-webpack-plugin) ⭐ 178 | 🐛 29 | 🌐 JavaScript | 📅 2026-10-12 Webpack plugin for Google Apps Script
 * [ggsrun](https://github.com/tanaikech/ggsrun) ⭐ 173 | 🐛 0 | 🌐 Go | 📅 2026-08-26 This is a CLI tool to execute Google Apps Script (GAS) on a terminal
 * [MaartenDesnouck/google-apps-script](https://github.com/MaartenDesnouck/google-apps-script) ⭐ 127 | 🐛 44 | 🌐 JavaScript | 📅 2026-02-04 gas, for locally developing Google Apps Script projects
@@ -101,7 +101,7 @@ A curated list of Google Apps Script resources. Want to add or fix something? Re
 * [rudimusmaximus/DevFlow](https://github.com/rudimusmaximus/DevFlow) ⭐ 53 | 🐛 60 | 🌐 JavaScript | 📅 2018-09-13 A Dev Flow for Google Apps Script
 * [selectnull/eslint-plugin-googleappsscript](https://github.com/selectnull/eslint-plugin-googleappsscript) ⭐ 52 | 🐛 4 | 🌐 JavaScript | 📅 2024-07-03 ESLint plugin for Google Apps Script environment
 * [mahaker/esbuild-gas-plugin](https://github.com/mahaker/esbuild-gas-plugin) ⭐ 45 | 🐛 3 | 🌐 TypeScript | 📅 2025-07-22 esbuild plugin for Google Apps Script
-* [labnol/vscode-google-apps-script](https://github.com/labnol/vscode-google-apps-script) ⭐ 39 | 🐛 1 | 📅 2022-02-27 Recommended extensions and editor settings for working with Google Apps Script in VS Code
+* [labnol/vscode-google-apps-script](https://github.com/labnol/vscode-google-apps-script) ⭐ 40 | 🐛 1 | 📅 2022-02-27 Recommended extensions and editor settings for working with Google Apps Script in VS Code
 * [namaggarwal/clasp-token-action](https://github.com/namaggarwal/clasp-token-action) ⭐ 23 | 🐛 2 | 🌐 JavaScript | 📅 2026-04-23 Github actions for clasp for CI for your AppScript projects.
 * [maelcaldas/clasp-types](https://github.com/maelcaldas/clasp-types) ⭐ 21 | 🐛 10 | 🌐 TypeScript | 📅 2025-12-02 A d.ts generator for clasp projects
 * [VladimirMikulic/parcel-optimizer-gas](https://github.com/VladimirMikulic/parcel-optimizer-gas) ⭐ 13 | 🐛 0 | 🌐 JavaScript | 📅 2023-06-04 🌀 Parcel plugin that enables Google Apps Script bundling
@@ -115,7 +115,7 @@ A curated list of Google Apps Script resources. Want to add or fix something? Re
 ### Starter Kits
 
 * [enuchi/React-Google-Apps-Script](https://github.com/enuchi/React-Google-Apps-Script) ⭐ 1,532 | 🐛 33 | 🌐 JavaScript | 📅 2026-02-14 This is your boilerplate project for developing React apps inside Google Sheets, Docs, Forms and Slides projects. It's perfect for personal projects and for publishing complex add-ons in the G Suite Marketplace.
-* [apps-script-starter](https://github.com/labnol/apps-script-starter) ⭐ 1,254 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-28 A starter kit for building Google Apps Script projects with modern JavaScript ES6, Webpack, Babel and ESLint inside Visual Studio Code
+* [apps-script-starter](https://github.com/labnol/apps-script-starter) ⭐ 1,254 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01 A starter kit for building Google Apps Script projects with modern JavaScript ES6, Webpack, Babel and ESLint inside Visual Studio Code
 * [howdy39/gas-clasp-starter](https://github.com/howdy39/gas-clasp-starter) ⭐ 259 | 🐛 0 | 🌐 TypeScript | 📅 2026-04-29 A starter template for Google Apps Script by clasp
 * [WildH0g/apps-script-engine-template](https://github.com/WildH0g/apps-script-engine-template) ⭐ 78 | 🐛 2 | 🌐 JavaScript | 📅 2025-11-04 A robust, highly configurable template for Google Apps Script projects with essential development tools out of the box
 * [PopGoesTheWza/ts-gas-project-starter](https://github.com/PopGoesTheWza/ts-gas-project-starter) ⭐ 67 | 🐛 6 | 🌐 JavaScript | 📅 2023-01-06 Sample repository for Typescript based Google Apps Script projects
@@ -124,7 +124,7 @@ A curated list of Google Apps Script resources. Want to add or fix something? Re
 * [JeanRemiDelteil/gas-starter-kit](https://github.com/JeanRemiDelteil/gas-starter-kit) ⭐ 32 | 🐛 0 | 🌐 JavaScript | 📅 2020-10-16 Empty project to start develop in Google AppsScript locally
 * [google-apps-script-template](https://github.com/nirazul/google-apps-script-template) ⚠️ Archived A feature rich task runner for Google Apps Script to write, lint and push modern code to your documents
 * [atti187/esmodules](https://github.com/atti187/esmodules) ⭐ 30 | 🐛 1 | 🌐 JavaScript | 📅 2021-12-26 Example repo of using esmodules with Apps Script
-* [MaksymStoianov/appsscript-boot](https://github.com/MaksymStoianov/appsscript-boot) ⭐ 28 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-28 A framework for Google Apps Script that simplifies API creation, route management, and maintains a clean project architecture.
+* [MaksymStoianov/appsscript-boot](https://github.com/MaksymStoianov/appsscript-boot) ⭐ 29 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-28 A framework for Google Apps Script that simplifies API creation, route management, and maintains a clean project architecture.
 * [artnc/gas-es6-webpack](https://github.com/artnc/gas-es6-webpack) ⭐ 22 | 🐛 1 | 🌐 JavaScript | 📅 2017-04-03 ES6+Webpack boilerplate for Google Apps Script
 * [gas-minimal-boilerplate](https://github.com/asciian/gas-minimal-boilerplate) ⭐ 17 | 🐛 9 | 🌐 JavaScript | 📅 2024-08-22 A minimal boilerplate with webpack for Google Apps Script
 * [rupampoddar/apps-script-template](https://github.com/rupampoddar/apps-script-template) ⭐ 17 | 🐛 1 | 🌐 JavaScript | 📅 2023-10-03 Starter template for Google Apps Script using Vite with support for React, Vue, Svelte and other frontend frameworks
@@ -187,7 +187,7 @@ A curated list of Google Apps Script resources. Want to add or fix something? Re
 
 ### Artificial Intelligence
 
-* [scriptit-fr/GenAIApp](https://github.com/scriptit-fr/GenAIApp) ⭐ 29 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-22 Google Apps Script binding for Gemini and OpenAI generative AI APIs
+* [scriptit-fr/GenAIApp](https://github.com/scriptit-fr/GenAIApp) ⭐ 30 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-22 Google Apps Script binding for Gemini and OpenAI generative AI APIs
 
 ### Parsing
 
@@ -232,7 +232,7 @@ A curated list of Google Apps Script resources. Want to add or fix something? Re
 * [Website Monitor](https://github.com/labnol/website-monitor) ⭐ 115 | 🐛 1 | 🌐 HTML | 📅 2020-10-01 Apps Script for monitoring the uptime of websites inside Google Sheets.
 * [Google Forms](https://github.com/labnol/google-forms) ⭐ 93 | 🐛 0 | 🌐 JavaScript | 📅 2018-12-25 Google Scripts for sending emails, generating PDFs and setting response limits inside Google Forms.
 * [email-studio-gmail-addon](https://github.com/labnol/email-studio-gmail-addon) ⭐ 85 | 🐛 0 | 🌐 JavaScript | 📅 2020-04-23 Gmail add-on for Mail Merge and Email Scheduler
-* [sajacy/google-sheets-what-if-analysis](https://github.com/sajacy/google-sheets-what-if-analysis) ⭐ 53 | 🐛 6 | 🌐 JavaScript | 📅 2026-11-26 Replicates the Excel "What-If Analysis" feature, Data Tables
+* [sajacy/google-sheets-what-if-analysis](https://github.com/sajacy/google-sheets-what-if-analysis) ⭐ 53 | 🐛 6 | 🌐 JavaScript | 📅 2026-12-01 Replicates the Excel "What-If Analysis" feature, Data Tables
 * [erickoledadevrel/crop-sheet](https://github.com/erickoledadevrel/crop-sheet) ⭐ 48 | 🐛 0 | 🌐 JavaScript | 📅 2022-06-30 An add-on for Google Sheets that allows you to easily remove extra rows and columns
 * [ericyd/gdrive-transfer](https://github.com/ericyd/gdrive-transfer) ⚠️ Archived Web app to transfer ownership of a Google Drive folder, including all sub-folders and documents
 * [Flubaroo](https://github.com/edcodeorg/flubaroo) ⭐ 27 | 🐛 1 | 🌐 JavaScript | 📅 2025-12-18 Add-on for Google Spreadsheets that allows teachers to quickly grade assignments, get insights into student performance, and share grades with their students electronically
@@ -249,7 +249,7 @@ A curated list of Google Apps Script resources. Want to add or fix something? Re
 * [Guf-Hub/TGBot](https://github.com/Guf-Hub/TGBot) ⭐ 52 | 🐛 4 | 🌐 JavaScript | 📅 2025-03-27 Google Apps Script library for working with the Telegram API. Google Apps Script библиотека для работы с API Telegram
 * [Facebook-bot-Google-Apps-Script](https://github.com/JZL/Facebook-bot-Google-Apps-Script) ⭐ 46 | 🐛 0 | 🌐 JavaScript | 📅 2016-07-02 A Facebook messenger bot implemented in Google Apps Script
 * [GroupMe Bots with Google Apps Script](https://github.com/william-reed/GroupMe-Bots-With-Google-Apps-Script) ⭐ 41 | 🐛 1 | 🌐 JavaScript | 📅 2020-03-22 Examples and resources for using the GroupMe Bot API with Google Apps Script
-* [banghasan/Telegram-Lib-GAS-V2](https://github.com/banghasan/Telegram-Lib-GAS-V2) ⭐ 24 | 🐛 0 | 🌐 JavaScript | 📅 2021-06-19 Library Telegram untuk Google Apps Script Versi 2
+* [banghasan/Telegram-Lib-GAS-V2](https://github.com/banghasan/Telegram-Lib-GAS-V2) ⭐ 23 | 🐛 0 | 🌐 JavaScript | 📅 2021-06-19 Library Telegram untuk Google Apps Script Versi 2
 * [Google-Telegram transfer bot](https://github.com/cyberonion256/google-telegram_transferbot) ⭐ 16 | 🐛 0 | 📅 2020-04-17 This Google Apps Script links a Telegram bot to a google spreadsheet and allows command-based information storaging
 * [Google Apps Script Sheet MQ](https://github.com/scrthq/GoogleAppsScriptSheetMQ) ⭐ 15 | 🐛 1 | 🌐 JavaScript | 📅 2019-03-19 Google Apps Script endpoint for Hangouts Chat bot using Sheets as a message queue
 
@@ -320,7 +320,7 @@ A curated list of Google Apps Script resources. Want to add or fix something? Re
 
 ### Assorted
 
-* [youtube/api-samples/apps-script](https://github.com/youtube/api-samples/tree/master/apps-script/snippets) ⭐ 6,028 | 🐛 405 | 🌐 Java | 📅 2026-11-18 The youtube-data-api.gs file in this directory contains code snippets that are generated by the Data API code snippet tool at: <https://developers.google.com/youtube/v3/code_samples/code_snippets>
+* [youtube/api-samples/apps-script](https://github.com/youtube/api-samples/tree/master/apps-script/snippets) ⭐ 6,029 | 🐛 405 | 🌐 Java | 📅 2026-11-18 The youtube-data-api.gs file in this directory contains code snippets that are generated by the Data API code snippet tool at: <https://developers.google.com/youtube/v3/code_samples/code_snippets>
 * [googlesamples/apps-script](https://github.com/googlesamples/apps-script) ⭐ 5,275 | 🐛 125 | 🌐 JavaScript | 📅 2026-07-30 Sample code for Google Apps Script, a cloud-based scripting service for Google Apps
 * [An Example of using an HTML form (e.g: "Contact Us" on a website) to send Email without a Backend Server (using a Google Script)](https://github.com/dwyl/html-form-send-email-via-google-script-without-server) ⭐ 3,206 | 🐛 26 | 🌐 HTML | 📅 2024-08-04
 * [google-docs](https://github.com/fastfedora/google-docs) ⚠️ Archived Libraries and functions used within Google Docs
@@ -329,11 +329,11 @@ A curated list of Google Apps Script resources. Want to add or fix something? Re
 * [derekantrican/Google-Apps-Script-Library](https://github.com/derekantrican/Google-Apps-Script-Library) ⭐ 40 | 🐛 1 | 🌐 JavaScript | 📅 2022-06-29 A variety of functions/programs written for Google Apps Script and Google services
 * [stardotbmp/google-sheet-functions](https://github.com/stardotbmp/google-sheet-functions) ⭐ 38 | 🐛 0 | 🌐 JavaScript | 📅 2023-12-15 A single repository for open sharing of custom functions I have found to be useful generally
 * [rudimusmaximus/BurningGAS](https://github.com/rudimusmaximus/BurningGAS) ⭐ 25 | 🐛 0 | 🌐 JavaScript | 📅 2019-10-23 Demonstrate various Google Apps Script using a menu of functions inside a fresh Google Sheet and container bound editor
-* [BkperApp](https://github.com/bkper/bkper-app) ⭐ 11 | 🐛 16 | 🌐 TypeScript | 📅 2026-08-25 A simple and secure way to access the Bkper API through Google Apps Script infrastructure
+* [BkperApp](https://github.com/bkper/bkper-app) ⭐ 11 | 🐛 16 | 🌐 TypeScript | 📅 2026-11-30 A simple and secure way to access the Bkper API through Google Apps Script infrastructure
 * [AutoSteamGifts](https://github.com/sudtanj/AutoSteamGifts) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2018-03-16 A Modified version based on Python script by joaopsys that run on Google server using Google App Script to automatically enter every giveaway that you can afford on SteamGifts.com
 
 [goto top ⇑](#google-apps-script-list)
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
