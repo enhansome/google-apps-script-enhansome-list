@@ -18,10 +18,10 @@
                 "language": "JavaScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-30T15:21:47Z",
-                "open_issues": 125,
+                "open_issues": 126,
                 "owner": "googleworkspace",
                 "repo": "apps-script-samples",
-                "stars": 5275,
+                "stars": 5276,
                 "topics": [
                   "adminsdk",
                   "apps-script",
@@ -183,7 +183,7 @@
             "language": "TypeScript",
             "license": "Apache-2.0",
             "last_commit": "2026-11-18T19:07:39Z",
-            "open_issues": 62,
+            "open_issues": 64,
             "owner": "google",
             "repo": "clasp",
             "stars": 5931,
@@ -212,7 +212,7 @@
             "open_issues": 51,
             "owner": "leonhartX",
             "repo": "gas-github",
-            "stars": 4691,
+            "stars": 4694,
             "topics": [
               "chrome-extension",
               "diff-dialog",
@@ -359,7 +359,7 @@
             "open_issues": 57,
             "owner": "brucemcpherson",
             "repo": "gas-fakes",
-            "stars": 82,
+            "stars": 83,
             "topics": [
               "appsscript",
               "containers",
@@ -626,7 +626,7 @@
                 "open_issues": 1,
                 "owner": "labnol",
                 "repo": "apps-script-starter",
-                "stars": 1254,
+                "stars": 1255,
                 "topics": [
                   "gmail",
                   "google-apps-script",
@@ -850,8 +850,8 @@
                 "id": 991221449,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T18:53:24Z",
-                "open_issues": 4,
+                "last_commit": "2026-12-01T22:38:38Z",
+                "open_issues": 6,
                 "owner": "bootgs",
                 "repo": "boot",
                 "stars": 29,
@@ -1680,8 +1680,8 @@
                 "id": 1022965453,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T18:14:08Z",
-                "open_issues": 57,
+                "last_commit": "2026-12-01T22:28:29Z",
+                "open_issues": 59,
                 "owner": "bootgs",
                 "repo": "utils",
                 "stars": 31,
@@ -2000,7 +2000,7 @@
                 "open_issues": 47,
                 "owner": "googleworkspace",
                 "repo": "apps-script-oauth2",
-                "stars": 1760,
+                "stars": 1761,
                 "topics": [
                   "apps-script",
                   "google-apps-script",
@@ -2258,7 +2258,7 @@
             "open_issues": 0,
             "owner": "labnol",
             "repo": "unsubscribe-gmail",
-            "stars": 1571,
+            "stars": 1572,
             "topics": [
               "gmail",
               "google-apps-script",
@@ -2284,7 +2284,7 @@
             "open_issues": 97,
             "owner": "alexwforsythe",
             "repo": "code-blocks",
-            "stars": 788,
+            "stars": 789,
             "topics": [
               "google-apps-script",
               "google-docs-addon",
@@ -2305,8 +2305,8 @@
             "id": 74598084,
             "language": "JavaScript",
             "license": "GPL-3.0",
-            "last_commit": "2026-09-11T00:14:54Z",
-            "open_issues": 61,
+            "last_commit": "2026-12-02T04:28:57Z",
+            "open_issues": 58,
             "owner": "Automattic",
             "repo": "google-docs-add-on",
             "stars": 168,
@@ -3142,7 +3142,7 @@
                     "open_issues": 112,
                     "owner": "dchester",
                     "repo": "jsonpath",
-                    "stars": 1426,
+                    "stars": 1427,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T13:33:22.239Z"
@@ -3175,7 +3175,7 @@
                 "open_issues": 405,
                 "owner": "youtube",
                 "repo": "api-samples",
-                "stars": 6029,
+                "stars": 6031,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:33:22.239Z"
@@ -3193,10 +3193,10 @@
                 "language": "JavaScript",
                 "license": "Apache-2.0",
                 "last_commit": "2026-07-30T15:21:47Z",
-                "open_issues": 125,
+                "open_issues": 126,
                 "owner": "googleworkspace",
                 "repo": "apps-script-samples",
-                "stars": 5275,
+                "stars": 5276,
                 "topics": [
                   "adminsdk",
                   "apps-script",
@@ -3434,7 +3434,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T18:18:58.907Z",
+    "last_updated": "2026-12-02T23:34:15.379Z",
     "original_repository_info": {
       "archived": false,
       "description": "The usual list of links to interesting resources for Google Apps Script",
@@ -3446,7 +3446,7 @@
       "open_issues": 16,
       "owner": "oshliaer",
       "repo": "google-apps-script-awesome-list",
-      "stars": 2098,
+      "stars": 2099,
       "topics": [
         "awesome-list",
         "awesome-lists",
